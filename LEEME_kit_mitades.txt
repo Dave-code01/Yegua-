@@ -1,0 +1,40 @@
+KIT DE DOS MITADES CON PINES DE UNION
+=====================================
+
+El modelo completo (cerrado, con base, arterias, vejiga y recto) cortado por el plano
+medio en dos mitades. Se unen con pines de encaje y se separan para ver el interior:
+endometrio, canal cervical, vagina, pliegue transverso, vejiga, uretra y recto.
+
+ARCHIVOS
+--------
+yegua_mitad_izquierda.stl ............. mitad izquierda (una pieza)
+yegua_mitad_derecha.stl ............... mitad derecha (una pieza)
+yegua_mitad_izquierda_multicolor.3mf .. mitad izquierda en 12 colores
+yegua_mitad_derecha_multicolor.3mf .... mitad derecha en 12 colores
+pines_union.stl ....................... 10 pines (6 necesarios + 4 de repuesto)
+
+Cada mitad ya viene colocada con la cara del corte hacia abajo: imprimala tal cual,
+apoyada sobre esa cara plana. Medidas de cada mitad: 117 x 195 x 101 mm.
+
+PINES
+-----
+Tipo A (base): 4 pines de 3,0 mm de diametro x 15,6 mm  -> 4 agujeros en la base
+Tipo B (cervix): 2 pines de 2,5 mm de diametro x 7,6 mm -> 2 agujeros en el cervix
+Los agujeros miden 0,3 mm mas que el pin (holgura para PLA/PETG).
+Imprima los pines de pie, con 100 % de relleno y capa de 0,12 mm.
+Si entran muy justos: lije el pin o escale los pines al 98 % en el slicer.
+Si quedan flojos: escale los pines al 102 % o use una gota de pegamento en UNA sola mitad
+(asi el modelo se puede seguir abriendo).
+
+MONTAJE
+-------
+1. Retire los soportes y limpie bien la cara del corte de las dos mitades.
+2. Inserte los 4 pines largos en los agujeros de la base de una mitad y los 2 cortos
+   en el cervix.
+3. Encaje la otra mitad; los pines la alinean. Para abrir el modelo, separe las mitades.
+
+AJUSTES DE IMPRESION DE LAS MITADES
+-----------------------------------
+PLA o PETG, capa 0,12-0,2 mm, 3 perimetros, relleno 10-15 %.
+Soportes tipo arbol: SI (cuernos, ovarios, ligamentos y arterias quedan en voladizo).
+No reduzca la escala: los pines y sus agujeros estan calculados para el tamano original.
